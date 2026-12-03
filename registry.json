@@ -3,5 +3,7 @@
   "includes": [
     "https://raw.githubusercontent.com/songloft-org/songloft-plugin-miot/refs/heads/main/registry.json"
   ],
-  "plugins": []
+  "plugins": [
+    "https://raw.githubusercontent.com/jornihe/songloft-netease-music/main/plugin.json"
+  ]
 }
